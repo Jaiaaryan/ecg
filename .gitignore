@@ -1,0 +1,71 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Datasets and data directories
+data/
+dataset/
+fake_data/
+train_data*/
+predicted_*/
+data_segmentation/
+
+# Large output directories
+fake_out/
+postprocess/gt_packed/
+postprocess/pred_packed/
+segmentation_task/dataset/images/
+segmentation_task/dataset/masks/
+segmentation_task/dataset/temp/
+
+# Training outputs (except model checkpoints)
+plots/
+predictions/
+*.csv
+!sample_list.txt
+!dataset_info.txt
+!processed_samples.txt
+
+# Keep model checkpoints (explicitly allow)
+!checkpoints/
+!*.pt
+!*.pth
+!weight/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# System files
+Thumbs.db
+.DS_Store

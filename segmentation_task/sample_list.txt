@@ -1,0 +1,8 @@
+# Sample list for ECG segmentation task
+# Format: sample_id,source
+# Lines starting with # are ignored
+
+# Example samples
+1006427285,0001
+1006427285,0003
+1006427285,0004
